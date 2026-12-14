@@ -1,0 +1,4 @@
+pydantic
+tzdata
+pytest
+pytest-asyncio
